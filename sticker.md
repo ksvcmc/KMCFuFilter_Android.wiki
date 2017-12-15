@@ -1,29 +1,7 @@
-# 1.filter配置
-    为提升美颜和贴纸使用时效率，v1.0.7版本之后，新增以下接口，将预览分辨率、是否使用前置镜像的配置信息同步到KMCFilter中。   
-    设置参数的方法和时机，可参考demo用法。
 
-   + **setMirror**​
+# 1. 在线贴纸
 
-     ```java
-     /**
-          * set mirror is enabled front camear mirror
-          * @param isMirror 是否开启了摄像头镜像
-          */
-         public void setMirror(boolean isMirror)
-     ```
-
-   + **setPreviewSize**​
-     ```java
-     /**
-          * set preview size
-          * @param width
-          * @param height
-          */
-         public void setPreviewSize(int width, int height)
-     ```
-# 2. 在线贴纸
-
-## 2.1 贴纸管理类KMCFilterManager
+## 1.1 贴纸管理类KMCFilterManager
 
    + **拉取贴纸索引信息**  
 
@@ -55,7 +33,7 @@
      ```
 
 
-## 2.2 加载贴纸
+## 1.2 加载贴纸
      贴纸下载完成后，创建KMCFitler实例，然后将KMCArMaterial设置给filter即可开始显示  
 
      ```java
@@ -65,7 +43,7 @@
       */
      void startShowingMaterial(KMCArMaterial material);
      ```
-# 3. 本地贴纸
+# 2. 本地贴纸
     
   从本地加载贴纸，可直接创建KMCFitler实例调用以下方法:  
   ```java
